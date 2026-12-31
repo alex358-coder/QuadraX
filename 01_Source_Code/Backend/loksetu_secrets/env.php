@@ -1,9 +1,9 @@
 <?php
 return [
     'DB_HOST' => 'localhost',
-    'DB_NAME' => 'dail_loksetudb',
-    'DB_USER' => 'dail_loksetudb',
-    'DB_PASS' => 'loksetu',
+    'DB_NAME' => 'db_name',
+    'DB_USER' => 'db_username',
+    'DB_PASS' => 'db_password',
     'DB_CHARSET' => 'utf8mb4',
 
     'FIREBASE_PROJECT_ID' => 'loksetu-d210f',
@@ -18,7 +18,7 @@ return [
     'ALLOWED_IMAGE_MIME' => ['image/jpeg', 'image/png', 'image/webp'],
     'ALLOWED_VIDEO_MIME' => ['video/mp4', 'video/3gpp', 'video/quicktime'],
 
-    'DEEPSEEK_API_KEY' => 'sk-89c61e95fa884137a7051892b4d3586b',
+    'DEEPSEEK_API_KEY' => 'your api key',
     'DEEPSEEK_API_URL' => 'https://api.deepseek.com/chat/completions',
     'DEEPSEEK_MODEL' => 'deepseek-chat',
     'DEEPSEEK_TIMEOUT_SECONDS' => 20,
