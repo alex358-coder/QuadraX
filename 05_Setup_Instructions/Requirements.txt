@@ -1,0 +1,67 @@
+LOKSETU - BACKEND ENVIRONMENT REQUIREMENTS
+==========================================
+
+1. SOFTWARE REQUIREMENTS
+- Web hosting with PHP 8.3 support
+- MySQL database
+- phpMyAdmin or equivalent database import tool
+- Domain or subdomain with HTTPS
+- Hosting file manager or FTP access
+- DeepSeek API key
+- Internet access for AI API requests
+
+2. BACKEND FOLDER STRUCTURE
+Backend/
+|-- loksetu_secrets/
+|-- api/
+|-- config/
+|-- loksetu_admin_dashboard/
+|-- uploads/
+
+3. SERVER DEPLOYMENT
+- Upload the backend files to the domain's public_html directory.
+- Place loksetu_secrets outside public_html.
+- Ensure the PHP configuration references the private secrets directory.
+- Ensure the uploads directory is writable by PHP.
+
+Example:
+Domain root/
+|-- loksetu_secrets/
+|-- public_html/
+    |-- Backend/
+        |-- api/
+        |-- config/
+        |-- loksetu_admin_dashboard/
+        |-- uploads/
+
+4. DATABASE CONFIGURATION
+- Create a MySQL database and database user.
+- Assign the required database permissions.
+- Import the provided Loksetu SQL database file using phpMyAdmin.
+- Verify that the required tables are created.
+
+5. PRIVATE CONFIGURATION
+Configure the existing files in loksetu_secrets with:
+- Database host
+- Database name
+- Database username
+- Database password
+- DeepSeek API key
+
+Do not publish credentials or commit them to a public repository.
+
+6. OFFICER DASHBOARD
+Dashboard folder: Backend/loksetu_admin_dashboard/
+Access the dashboard through the configured domain and dashboard login page.
+
+7. DEPLOYMENT VERIFICATION
+- Verify database connectivity.
+- Verify officer dashboard login.
+- Verify Android application API connectivity.
+- Test complaint submission and status tracking.
+- Verify DeepSeek AI processing.
+- Verify file uploads.
+
+Note: This is a deployment requirements document, not a Python dependency file.
+The exact SQL file location and configuration filenames must be confirmed from
+the backend package.

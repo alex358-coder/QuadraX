@@ -1,0 +1,135 @@
+# **Loksetu – Environment Configuration Guide**
+
+This guide explains how to deploy the Loksetu backend, configure the MySQL database, set up the DeepSeek API credentials, and access the Officer Admin Dashboard.
+
+## **1. Prerequisites**
+
+- Web hosting with PHP 8.3 support
+- MySQL database
+- phpMyAdmin
+- Configured domain or subdomain
+- DeepSeek API key
+- Access to the hosting File Manager
+
+## **2. Upload the Backend**
+
+1. Log in to your hosting control panel.
+2. Select your domain or subdomain.
+3. Open the File Manager.
+4. Navigate to the `public_html` directory.
+5. Upload the complete Loksetu backend folder.
+6. Extract the folder if it is uploaded as a ZIP file.
+
+domain
+|
+|--loksetu_secreat
+|
+|__public_html
+	     |
+             |
+             backend_oksetu
+			  |
+			  |
+			  |/api
+		          |/config
+			   /loksetu_admin_dashboard
+			   /uploads
+
+
+
+The `loksetu_secreate` folder must remain outside the `public_html` directory.
+
+## **4. MySQL Database Configuration**
+
+### **Step 1: Create a Database**
+
+1. Open the hosting control panel.
+2. Navigate to MySQL Databases.
+3. Create a new database.
+4. Create a database user and password.
+5. Assign the user the required database permissions.
+
+### **Step 2: Import the Database**
+
+1. Open phpMyAdmin.
+2. Select the newly created database.
+3. Navigate to the **Import** section.
+4. Locate the SQL file inside the backend's `database` folder.
+5. Select the `.sql` file.
+6. Click **Import** or **Go**.
+7. Verify that all required tables are created successfully.
+
+## **5. Secret Configuration**
+
+Navigate to the `loksetu_secreate` folder, located outside `public_html`.
+
+Configure the existing credential files with the following details:
+
+| Configuration    | Description         |
+| ---------------- | ------------------- |
+| DB_HOST          | MySQL database host |
+| DB_NAME          | Database name       |
+| DB_USER          | Database username   |
+| DB_PASSWORD      | Database password   |
+| DEEPSEEK_API_KEY | DeepSeek API key    |
+
+### **Important security requirements**
+
+- Keep the secret folder outside `public_html`.
+- Never expose database credentials through public APIs.
+- Never commit credentials to GitHub.
+- Ensure PHP has permission to read the private configuration files.
+- Use HTTPS for the domain.
+
+## **6. Officer Admin Dashboard**
+
+The Officer Admin Dashboard is located inside the `loksetu_admin` folder.
+
+**Dashboard URL format:**
+
+```plaintext
+https://yourdomain.com/loksetu_backend/loksetu_admin/login.php
+```
+
+Replace `yourdomain.com` with your actual domain.
+
+The dashboard provides access to:
+
+- Dashboard overview
+- Complaint management
+- Department-wise complaints
+- Strict action management
+- Escalation management
+- Officer management
+- Role-based officer access
+
+## **7. Final Deployment Checklist**
+
+- Backend uploaded to the domain.
+- MySQL database created.
+- SQL database imported successfully.
+- Database credentials configured.
+- DeepSeek API key configured.
+- Secret folder placed outside `public_html`.
+- Officer dashboard accessible.
+- Android application API connection verified.
+- Complaint submission tested.
+- AI complaint processing tested.
+- Complaint status tracking verified.
+
+## **8. Expected Result**
+
+After completing the configuration, Loksetu should be ready for end-to-end testing.
+
+**Citizen Android Application**
+
+**PHP REST API Backend**
+
+**MySQL Database**
+
+**DeepSeek AI**
+
+**Officer Admin Dashboard**
+
+**Loksetu**\
+*Your Voice. Our Mission. A Better Tomorrow.*
